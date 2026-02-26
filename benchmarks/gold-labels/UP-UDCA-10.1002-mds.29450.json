@@ -1,0 +1,16 @@
+{
+  "id": "UP-UDCA",
+  "doi": "10.1002/mds.29450",
+  "source_text_file": "benchmarks/sources/udca-up-trial-2023.txt",
+  "expected_terms": {
+    "pico.population": ["participants", "parkinson"],
+    "pico.intervention": ["udca"],
+    "pico.comparator": ["placebo"],
+    "design.sample_size": ["31"],
+    "endpoint.name": ["safety", "tolerability"],
+    "endpoint.result": ["safe", "well tolerated"],
+    "endpoint.effect": ["treatment estimate", "-1.929"],
+    "endpoint.p_value": ["p=0.024"],
+    "risk.randomization": ["present"]
+  }
+}

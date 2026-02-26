@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TrialArc</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>TrialArc</h1>
+      <p class="sub">Upload a trial PDF or enter DOI to generate a citation-grounded brief.</p>
+
+      <section class="panel">
+        <h2>Start analysis</h2>
+        <form id="trial-form">
+          <label>
+            DOI
+            <input type="text" id="doi" name="doi" placeholder="10.1056/NEJMoa1511939" />
+          </label>
+          <div class="or">or</div>
+          <label>
+            PDF
+            <input type="file" id="pdf" name="pdf" accept="application/pdf" />
+          </label>
+          <button type="submit">Analyze trial</button>
+        </form>
+        <p id="status" class="status idle">Idle</p>
+      </section>
+
+      <section id="result-shell" class="panel hidden">
+        <div class="result-top">
+          <h2 id="trial-title">Trial result</h2>
+          <div class="exports">
+            <a id="export-md" target="_blank">Export .md</a>
+            <a id="export-pdf" target="_blank">Export .pdf</a>
+          </div>
+        </div>
+
+        <div id="summary-chips" class="chips"></div>
+
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-tab="overview">Overview</button>
+          <button class="tab" data-tab="endpoints">Endpoints & stats</button>
+          <button class="tab" data-tab="bias">Bias/quality</button>
+          <button class="tab" data-tab="applicability">Applicability</button>
+        </div>
+
+        <div class="tab-panel active" id="panel-overview"></div>
+        <div class="tab-panel" id="panel-endpoints"></div>
+        <div class="tab-panel" id="panel-bias"></div>
+        <div class="tab-panel" id="panel-applicability"></div>
+
+        <details class="raw-json">
+          <summary>Raw extraction JSON</summary>
+          <pre id="raw-json"></pre>
+        </details>
+      </section>
+
+      <section id="qa-shell" class="panel hidden">
+        <h2>Ask follow-up question</h2>
+        <form id="qa-form">
+          <input id="question" placeholder="What was the primary endpoint result?" />
+          <button type="submit">Ask</button>
+        </form>
+        <div id="qa-answer" class="qa-answer"></div>
+      </section>
+
+      <footer class="footer">
+        Educational/research support only. Not medical advice.
+      </footer>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

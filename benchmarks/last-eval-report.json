@@ -1,0 +1,320 @@
+{
+  "evaluated": 4,
+  "precision": 1,
+  "recall": 1,
+  "f1": 1,
+  "counts": {
+    "tp": 33,
+    "fp": 0,
+    "fn": 0
+  },
+  "details": [
+    {
+      "id": "DAPA-CKD",
+      "doi": "10.1056/NEJMoa2024816",
+      "title": "DAPA-CKD",
+      "endpoint_count": 3,
+      "field_scores": [
+        {
+          "field": "pico.population",
+          "expected_terms": [
+            "chronic kidney disease"
+          ],
+          "predicted": "In this multicenter, double-blind, randomized trial, we enrolled 4304 participants with chronic kidney disease and assigned them to dapagliflozin 10 mg once daily or placebo",
+          "match": true
+        },
+        {
+          "field": "pico.intervention",
+          "expected_terms": [
+            "dapagliflozin"
+          ],
+          "predicted": "dapagliflozin 10 mg once daily",
+          "match": true
+        },
+        {
+          "field": "pico.comparator",
+          "expected_terms": [
+            "placebo"
+          ],
+          "predicted": "placebo",
+          "match": true
+        },
+        {
+          "field": "design.sample_size",
+          "expected_terms": [
+            "4304"
+          ],
+          "predicted": "4304",
+          "match": true
+        },
+        {
+          "field": "endpoint.name",
+          "expected_terms": [
+            "primary"
+          ],
+          "predicted": "primary endpoint",
+          "match": true
+        },
+        {
+          "field": "endpoint.result",
+          "expected_terms": [
+            "kidney"
+          ],
+          "predicted": "The primary endpoint was a sustained decline in estimated glomerular filtration rate of at least 50%, end-stage kidney disease, or death from renal or cardiovascular causes. The primary endpoint occurred in 9.2% in the dapagliflozin group and 14.5% in the placebo group (hazard ratio, 0.61; 95% CI, 0.51 to 0.72; p<0.001)",
+          "match": true
+        },
+        {
+          "field": "endpoint.effect",
+          "expected_terms": [
+            "hazard ratio",
+            "0.61"
+          ],
+          "predicted": "hazard ratio, 0.61",
+          "match": true
+        },
+        {
+          "field": "endpoint.p_value",
+          "expected_terms": [
+            "p<0.001"
+          ],
+          "predicted": "p<0.001",
+          "match": true
+        },
+        {
+          "field": "risk.randomization",
+          "expected_terms": [
+            "present"
+          ],
+          "predicted": "present",
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "LIXIPARK",
+      "doi": "10.1056/NEJMoa2312323",
+      "title": "LIXIPARK",
+      "endpoint_count": 1,
+      "field_scores": [
+        {
+          "field": "pico.population",
+          "expected_terms": [
+            "early",
+            "parkinson"
+          ],
+          "predicted": "In participants with early Parkinson's disease, lixisenatide therapy resulted in less progression of motor disability than placebo at 12 months in a phase 2 trial but was associated with gastrointestinal side effects",
+          "match": true
+        },
+        {
+          "field": "pico.intervention",
+          "expected_terms": [
+            "lixisenatide"
+          ],
+          "predicted": "lixisenatide",
+          "match": true
+        },
+        {
+          "field": "pico.comparator",
+          "expected_terms": [
+            "placebo"
+          ],
+          "predicted": "placebo",
+          "match": true
+        },
+        {
+          "field": "endpoint.name",
+          "expected_terms": [
+            "motor",
+            "disability"
+          ],
+          "predicted": "less progression of motor disability",
+          "match": true
+        },
+        {
+          "field": "endpoint.result",
+          "expected_terms": [
+            "less",
+            "progression"
+          ],
+          "predicted": "In participants with early Parkinson's disease, lixisenatide therapy resulted in less progression of motor disability than placebo at 12 months in a phase 2 trial but was associated with gastrointestinal side effects",
+          "match": true
+        },
+        {
+          "field": "risk.randomization",
+          "expected_terms": [
+            "unclear"
+          ],
+          "predicted": "unclear",
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "SPRINT",
+      "doi": "10.1056/NEJMoa1511939",
+      "title": "SPRINT",
+      "endpoint_count": 3,
+      "field_scores": [
+        {
+          "field": "pico.population",
+          "expected_terms": [
+            "participants",
+            "cardiovascular"
+          ],
+          "predicted": "Background: We randomly assigned 9361 participants at increased cardiovascular risk, without diabetes, to a systolic blood-pressure target of less than 120 mm Hg (intensive treatment) or less than 140 mm Hg (standard treatment)",
+          "match": true
+        },
+        {
+          "field": "pico.intervention",
+          "expected_terms": [
+            "intensive",
+            "blood pressure"
+          ],
+          "predicted": "systolic blood-pressure target of less than 120 mm Hg intensive treatment",
+          "match": true
+        },
+        {
+          "field": "pico.comparator",
+          "expected_terms": [
+            "standard"
+          ],
+          "predicted": "less than 140 mm Hg standard treatment",
+          "match": true
+        },
+        {
+          "field": "design.sample_size",
+          "expected_terms": [
+            "9361"
+          ],
+          "predicted": "9361",
+          "match": true
+        },
+        {
+          "field": "endpoint.name",
+          "expected_terms": [
+            "primary"
+          ],
+          "predicted": "primary composite outcome",
+          "match": true
+        },
+        {
+          "field": "endpoint.result",
+          "expected_terms": [
+            "cardiovascular"
+          ],
+          "predicted": "The primary composite outcome included myocardial infarction, acute coronary syndrome, stroke, heart failure, or death from cardiovascular causes. During follow-up of 3.26 years, the primary outcome occurred at a lower rate in the intensive-treatment group (hazard ratio, 0.75; 95% CI, 0.64 to 0.89; p<0.001)",
+          "match": true
+        },
+        {
+          "field": "endpoint.effect",
+          "expected_terms": [
+            "hazard ratio",
+            "0.75"
+          ],
+          "predicted": "hazard ratio, 0.75",
+          "match": true
+        },
+        {
+          "field": "endpoint.p_value",
+          "expected_terms": [
+            "p<0.001"
+          ],
+          "predicted": "p<0.001",
+          "match": true
+        },
+        {
+          "field": "risk.randomization",
+          "expected_terms": [
+            "present"
+          ],
+          "predicted": "present",
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "UP-UDCA",
+      "doi": "10.1002/mds.29450",
+      "title": "UP-UDCA",
+      "endpoint_count": 4,
+      "field_scores": [
+        {
+          "field": "pico.population",
+          "expected_terms": [
+            "participants",
+            "parkinson"
+          ],
+          "predicted": "Methods: The UP (UDCA in Parkinson disease) study was a phase II, randomised, double-blind, placebo-controlled trial of UDCA (30 mg/kg daily, 2:1 randomisation UDCA vs placebo) in 30 participants with Parkinson disease for 48 weeks",
+          "match": true
+        },
+        {
+          "field": "pico.intervention",
+          "expected_terms": [
+            "udca"
+          ],
+          "predicted": "UDCA",
+          "match": true
+        },
+        {
+          "field": "pico.comparator",
+          "expected_terms": [
+            "placebo"
+          ],
+          "predicted": "placebo",
+          "match": true
+        },
+        {
+          "field": "design.sample_size",
+          "expected_terms": [
+            "31"
+          ],
+          "predicted": "31",
+          "match": true
+        },
+        {
+          "field": "endpoint.name",
+          "expected_terms": [
+            "safety",
+            "tolerability"
+          ],
+          "predicted": "safety and tolerability",
+          "match": true
+        },
+        {
+          "field": "endpoint.result",
+          "expected_terms": [
+            "safe",
+            "well tolerated"
+          ],
+          "predicted": "Primary outcome was safety and tolerability. Results: UDCA was safe and well tolerated, with only mild transient gastrointestinal adverse events more frequent in the UDCA treatment group",
+          "match": true
+        },
+        {
+          "field": "endpoint.effect",
+          "expected_terms": [
+            "treatment estimate",
+            "-1.929"
+          ],
+          "predicted": "treatment estimate -1.929",
+          "match": true
+        },
+        {
+          "field": "endpoint.p_value",
+          "expected_terms": [
+            "p=0.024"
+          ],
+          "predicted": "P=0.024",
+          "match": true
+        },
+        {
+          "field": "risk.randomization",
+          "expected_terms": [
+            "present"
+          ],
+          "predicted": "present",
+          "match": true
+        }
+      ]
+    }
+  ]
+}

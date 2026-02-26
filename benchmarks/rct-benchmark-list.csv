@@ -1,0 +1,26 @@
+id,doi,title,specialty,priority
+rct-001,10.1056/NEJMoa1409077,PARADIGM-HF,cardiology,high
+rct-002,10.1056/NEJMoa1817083,DECLARE-TIMI 58,cardiology,high
+rct-003,10.1056/NEJMoa2110956,DELIVER,cardiology,high
+rct-004,10.1056/NEJMoa1000678,EMPA-REG OUTCOME,endocrinology,high
+rct-005,10.1056/NEJMoa2204233,STEP 1,endocrinology,high
+rct-006,10.1056/NEJMoa2032183,DAPA-CKD,nephrology,medium
+rct-007,10.1056/NEJMoa2024816,RECOVERY Dexamethasone,infectious-disease,high
+rct-008,10.1056/NEJMoa2100433,TOGETHER Trial,infectious-disease,medium
+rct-009,10.1056/NEJMoa2107934,REMAP-CAP IL-6,critical-care,medium
+rct-010,10.1056/NEJMoa1511939,SPRINT,hypertension,high
+rct-011,10.1056/NEJMoa1312809,SIGNIFY,cardiology,low
+rct-012,10.1056/NEJMoa1306359,SYNTAX II,cardiology,low
+rct-013,10.1056/NEJMoa1107038,ARISTOTLE,cardiology,medium
+rct-014,10.1056/NEJMoa1803213,ODYSSEY OUTCOMES,lipidology,medium
+rct-015,10.1056/NEJMoa1811744,ASCEND,diabetes,medium
+rct-016,10.1056/NEJMoa1804989,CREDENCE,nephrology,high
+rct-017,10.1056/NEJMoa2034577,SOLOIST-WHF,cardiology,low
+rct-018,10.1056/NEJMoa2107038,EMPEROR-Preserved,cardiology,high
+rct-019,10.1056/NEJMoa2114554,SURMOUNT-1,endocrinology,medium
+rct-020,10.1056/NEJMoa2109447,CLEAR Outcomes,cardiology,medium
+rct-021,10.1056/NEJMoa2206601,SELECT Obesity CV Trial,cardiology,medium
+rct-022,10.1056/NEJMoa1712746,COMPASS,vascular,high
+rct-023,10.1056/NEJMoa2204609,DELIGHT CKD,nephrology,low
+rct-024,10.1056/NEJMoa2203669,REVIVED-BCIS2,cardiology,low
+rct-025,10.1056/NEJMoa2307099,CLOUT Trial,oncology,low

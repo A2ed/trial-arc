@@ -1,0 +1,16 @@
+{
+  "id": "SPRINT",
+  "doi": "10.1056/NEJMoa1511939",
+  "source_text_file": "benchmarks/sources/sprint.txt",
+  "expected_terms": {
+    "pico.population": ["participants", "cardiovascular"],
+    "pico.intervention": ["intensive", "blood pressure"],
+    "pico.comparator": ["standard"],
+    "design.sample_size": ["9361"],
+    "endpoint.name": ["primary"],
+    "endpoint.result": ["cardiovascular"],
+    "endpoint.effect": ["hazard ratio", "0.75"],
+    "endpoint.p_value": ["p<0.001"],
+    "risk.randomization": ["present"]
+  }
+}

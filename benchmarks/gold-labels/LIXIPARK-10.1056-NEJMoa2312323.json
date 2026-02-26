@@ -1,0 +1,13 @@
+{
+  "id": "LIXIPARK",
+  "doi": "10.1056/NEJMoa2312323",
+  "source_text_file": "benchmarks/sources/lixisenatide-parkinsons-2024.txt",
+  "expected_terms": {
+    "pico.population": ["early", "parkinson"],
+    "pico.intervention": ["lixisenatide"],
+    "pico.comparator": ["placebo"],
+    "endpoint.name": ["motor", "disability"],
+    "endpoint.result": ["less", "progression"],
+    "risk.randomization": ["unclear"]
+  }
+}

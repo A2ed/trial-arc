@@ -1,0 +1,35 @@
+{
+  "trial_id": "example-trial-id",
+  "metadata": {
+    "title": "",
+    "doi": ""
+  },
+  "gold": {
+    "pico": {
+      "population": "",
+      "intervention": "",
+      "comparator": "",
+      "outcomes": []
+    },
+    "design": {
+      "trial_type": "",
+      "sample_size": "",
+      "follow_up": ""
+    },
+    "endpoints": [
+      {
+        "endpoint_type": "primary",
+        "result": "",
+        "effect_size": "",
+        "confidence_interval": "",
+        "p_value": ""
+      }
+    ],
+    "risk_of_bias": {
+      "randomization": "present|absent|unclear",
+      "blinding": "present|absent|unclear",
+      "dropout_attrition": "present|absent|unclear",
+      "allocation_concealment": "present|absent|unclear"
+    }
+  }
+}

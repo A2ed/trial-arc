@@ -1,0 +1,16 @@
+{
+  "id": "DAPA-CKD",
+  "doi": "10.1056/NEJMoa2024816",
+  "source_text_file": "benchmarks/sources/dapa-ckd.txt",
+  "expected_terms": {
+    "pico.population": ["chronic kidney disease"],
+    "pico.intervention": ["dapagliflozin"],
+    "pico.comparator": ["placebo"],
+    "design.sample_size": ["4304"],
+    "endpoint.name": ["primary"],
+    "endpoint.result": ["kidney"],
+    "endpoint.effect": ["hazard ratio", "0.61"],
+    "endpoint.p_value": ["p<0.001"],
+    "risk.randomization": ["present"]
+  }
+}

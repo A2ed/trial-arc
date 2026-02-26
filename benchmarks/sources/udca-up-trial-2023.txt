@@ -1,0 +1,19 @@
+A double-blind, randomized, placebo-controlled trial of UDCA in Parkinson’s disease.
+Published in final edited form as Mov Disord. 2023 May 29;38(8):1493-1502. doi:10.1002/mds.29450.
+
+Methods:
+The UP (UDCA in PD) study was a phase II, randomised, double-blind, placebo-controlled trial of UDCA (30 mg/kg daily, 2:1 randomisation UDCA vs placebo) in 30 participants with PD for 48 weeks.
+In total 31 participants were randomised, 11 to placebo and 20 to 30mg/kg of UDCA daily, titrated to target dose over approximately 8 weeks.
+Primary outcome was safety and tolerability.
+Secondary outcomes included 31P-MRS, supervised gait analysis, and MDS-UPDRS-III.
+
+Results:
+UDCA was safe and well tolerated, with only mild transient gastrointestinal adverse events more frequent in the UDCA treatment group.
+In total, 25 participants underwent 31P-MRS before and after treatment (UDCA n=16, placebo n=9).
+Mean midbrain Gibbs free energy of ATP hydrolysis reduced by -0.672 kJ/mole in the UDCA group, but increased by +2.145 kJ/mole in the placebo group from baseline to week 48 (treatment estimate -1.929, 95% CI -3.472 to -0.385, P=0.024).
+Mean midbrain inorganic phosphate increased in the UDCA group and reduced in placebo (treatment estimate 0.032, 95% CI 0.013 to 0.051, P=0.004).
+Cadence improved in the UDCA group but deteriorated in the placebo group between baseline and 48 weeks, with group-difference P=0.0253.
+MDS-UPDRS-III OFF scores improved by a mean of 1.68 points in the UDCA group and by 5.2 points in placebo, with mean difference 3.52 (95% CI -1.83 to 8.86, P=0.1844).
+
+Conclusions:
+High dose UDCA was safe and well tolerated in early PD. Larger trials are needed to further evaluate disease-modifying effects.
